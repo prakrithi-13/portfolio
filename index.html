@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakrithi - Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- AI/Tech background elements -->
+    <div class="tech-bg">
+        <div class="grid-overlay"></div>
+        <div class="glowing-orb orb-1"></div>
+        <div class="glowing-orb orb-2"></div>
+        <div class="glowing-orb orb-3"></div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">Prakrithi<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero fade-in">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Prakrithi</h1>
+                <h2 class="typing-text">I am a <span class="typed-cursor"></span></h2>
+                <p class="tagline">Passionate About Building Creative and Smart Digital Solutions</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View Work</a>
+                    <a href="#" class="btn secondary-btn" id="download-resume">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="profile-art">
+                    <div class="glow-circle"></div>
+                    <div class="glow-circle2"></div>
+                    <i class="fa-solid fa-code"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content fade-in glass-card about-card">
+                <div class="about-text">
+                    <p>I am a creative and passionate <strong>2nd Year Computer Science student</strong> interested in web development, software development, problem solving, and modern technologies.</p>
+                    <p>I enjoy building interactive websites and learning new technical skills to stay ahead in the ever-evolving tech landscape.</p>
+                    <div class="about-stats">
+                        <div class="stat-card glass-card">
+                            <h3>2nd</h3>
+                            <p>Year CS Student</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <h3>10+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <h3>100%</h3>
+                            <p>Dedication</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-container fade-in">
+                <div class="skill-card glass-card">
+                    <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                    <h3>HTML</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-database skill-icon" style="color: #4479A1;"></i>
+                    <h3>SQL</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-server skill-icon" style="color: #F29111;"></i>
+                    <h3>DBMS</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-java skill-icon" style="color: #5382a1;"></i>
+                    <h3>Java</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-terminal skill-icon" style="color: #A8B9CC;"></i>
+                    <h3>C Programming</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-project-diagram skill-icon" style="color: #10b981;"></i>
+                    <h3>Data Structures</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid fade-in">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-art gradient-1">
+                        <i class="fab fa-spotify project-icon"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Spotify App Development</h3>
+                        <p>A full-featured music player application inspired by Spotify with a sleek dark UI, custom controls, and responsive design.</p>
+                        <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-art gradient-2">
+                        <i class="fab fa-whatsapp project-icon"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>WhatsApp Automation</h3>
+                        <p>An automated messaging bot for WhatsApp utilizing intelligent routing to handle queries and perform automated scheduling tasks.</p>
+                        <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-art gradient-3">
+                        <i class="fas fa-layer-group project-icon"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Interactive UI Features</h3>
+                        <p>A library of modern, reusable UI components including glassmorphism cards, dynamic hover effects, and micro-animations.</p>
+                        <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container fade-in">
+                <div class="contact-info glass-card p-4">
+                    <h3>Let's build something amazing together.</h3>
+                    <p>I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:anchanrameshpoojary@gmail.com" class="contact-method glass-card">
+                            <i class="fas fa-envelope"></i>
+                            <span>anchanrameshpoojary@gmail.com</span>
+                        </a>
+                        <div class="contact-method glass-card">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Available Worldwide</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="glass-card"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com" target="_blank" aria-label="GitHub" class="glass-card"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form glass-card" id="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Prakrithi. All rights reserved.</p>
+        <p class="footer-tagline">Creative Developer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
